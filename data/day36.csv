@@ -1,0 +1,425 @@
+﻿index,Word,Meaning,Synonyms,Example
+0,cryptic,수수께끼 같은|모호한|몸을 숨기기에 알맞은,mysterious; enigmatic; puzzling; riddling; obscure,The message in the book was too cryptic for them to understand.
+1,contentious,다투기 좋아하는|논쟁을 불러일으키는,quarrelsome; controversial; polemic; argumentative; battlesome; disputatious; dissentious; agonistic; contradictory; disputable; debatable; controvertible,"He and Mr. Dalton had a famously contentious working relationship, sometimes likened to a cat trying to live in harmony with a dog."
+2,benevolent,"인자한, 자비로운, 인정 많은",kindly; philanthropic; generous; benign; charitable,
+3,enthralling,"마음을 사로잡는, 아주 재미있는","captivating, riveting, bewitching, fascinating; enslave",
+4,consensus,"여론, 대다수의 의견, (의견 등의) 일치, 합의",unanimity,
+5,exterminate,"(종족, 질병, 해충 따위를) 멸종시키다, 박멸하다",destroy; eradicate; extirpate; stamp out; root up; get rid of; wipe out; eradication; annihilation; extirpation,
+6,impose,"(법, 세금, 의무 등을) 부과하다|(의견을) 강요하다|편승하다, ~을 이용하다",levy; place; force; take advantage of,Very high taxes have recently been imposed on cigarettes.
+7,meddling,"참견하는, 간섭하는| (쓸데없는) 간섭, 참견","interfering, interloping, tampering with",
+8,propagate,"(사상을) 선전하다, 전파하다, 보급시키다| (식물을) 번식[증식]시키다","spread, disseminate, disperse, distribute, promulgate, diffuse, sow, strew; proliferate, multiply, reproduce",
+9,spurious,"가짜의, 위조의|비논리적인, 그럴싸한",fake; counterfeit; plausible; specious; illogical,
+10,fabrication,"속이기 위해 꾸며낸 말|제조, 조립|구조물","invention, lie, fable, fiction, concoction, manufacture, assembly",
+11,puritanical,"청교도적인|엄격한, 금욕적인","strict, moralistic, ascetic, stoic, austere, abstemious, abstinent",
+12,segregate,"격리하다, 격리시키다|분리하다, 분리시키다|차별대우를 하다",isolate; insulate; seclude; sequester; quarantine; shut off; set apart; separate; detach; disjoin; dissociate; discriminate,
+13,strenuous,"(일이나 행위가) 힘이 많이 드는, 격렬한|왕성한, 정력적인|분투적인",arduous; laborious; hard; vigorous; energetic,
+14,indolent,"게으른, 무활동의|(종양 등이) 무통성의, 더디게 진행하는|게으른 사람",lazy; inert; sluggish; idle; remiss; otiose; dolittle; inactive; dormant; painless; idler; lazybones; sluggard; dawdler; sloven; sloth; idleness; laziness,
+15,retaliate,"(같은 방법으로) 보복하다, 앙갚음하다|(국제무역에서) 보복 관세하다",revenge; avenge; repay; get even with; get square with; get back at; hit back,
+16,grievance,"불평, 불반, 항의","complaint, discontent, dissatisfaction",
+17,competent,"(~을 해낼) 능력, 자격이 있는, 유능한",capable; talented; efficient; apt; intellectual; adequate; qualifiable; qualified; habile,Mr. Becker is the most competent student in my class.
+18,remedy,치료|치료약|구제책|구제절차|치료하다|교정하다|구제하다,cure; treatment; therapy; correct; heal,Some of technology’s negative aspects are extremely hard to remedy.
+19,gratis,"무료로, 공짜로","gratuitously, for nothing, without pay, free of charge, costfree, buckshee",
+20,unanimous,만장일치의,in full accord; consensus; by common consent; with one voice,"On July 4, 1776, after the committee had made some changes in a few phrases, the Declaration was read, voted upon, and accepted unanimously."
+21,voracious,"게걸스럽게 먹는, 식욕이 왕성한, 탐욕적인|열성이 대단한, 골몰하는","gluttonous, greedy, ravenous, rapacious, avaricious, grasping, miserly, covetous, piggish, swinish, hoggish;enthusiastic, avid, eager",
+22,flatter,"아첨하다, 알랑거리다, 치켜세우다|우쭐해지다, 자만하다|(사진 등이 사람을) 실물보다 좋게 나타내다",praise too much; gratify; blarney; play up; adulate; toady; cringe; ingratiate; butter; swell; be elated by,He always tries to flatter his boss with compliments.
+23,deceptive,"속이는, 현혹시키는, 믿을 수 없는",misleading; deceitful; delusive; fallacious,The fair trade law prohibits unfair or deceptive advertising in any medium.
+24,subsequent,"그 다음의, 차후의, 뒤이어 일어나는",following; later; next; successive; after; ensuing; succeeding; consecutive; consequential; sequential; incident,"We made plans for a visit, but subsequent difficulties with the car prevented it."
+25,sluggish,"느린, 완만한|게으름 피우는, 나태한|게으른 사람",slow; languid; lethargic; inactive; idle; lazy; slothful; indolent; sloven; idler; lazybones; drone; truant; do-nothing,
+26,chasten,"잘못을 깨닫게 하다, 벌하여 바로잡다","discipline, chastise, castigate, correct",
+27,induce,"권유하다, 설득하여 ~시키다|일으키다, 야기하다, 유발하다|(진통, 분만을) 인공적으로 일으키다",persuade; bid; solicit; tout; cause; instigate; bring about; give rise to; stimulus; motive; incentive,
+28,derivative,"파생어, 파생 상품|다른 것을 본뜬, 파생적인",spin-off; by-product; offshoot; unoriginal; copied; originate in; arise from; spring from; stem from,Derivatives are products that are a means of hedging against fluctuations in interest rates and exchange rates.
+29,crave,간청하다; 갈망하다| (어떤 사정 등이) ~을 필요로 하다,"desire, beg, solicit, implore, entreat, beseech, plead for, pant for, pine for, thirst for; need, want, cry out for",
+30,acquit,"무죄라고 하다, 혐의를 벗겨주다|석방하다, 면제하다",exonerate; absolve; pronounce not guilty; exculpate; discharge; release; let off; turn loose; set free; liberate,
+31,insinuate,(불쾌한 일을) 넌지시 암시하다|(교묘하게) 자신을 사이라 끼워 넣다,"suggest indirectly, imply, hint, intimate;ingratiate",
+32,ephemeral,"순식간의, 덧없는, 일시적인|하루살이 목숨의, (곤충 등이) 명이 짧은",transient; fleeting; evanescent; momentary; temporary; short-lived; of a day,"In contrast to the durability of the old classic movies, many of today’s movies seem designed to have only ephemeral appeal."
+33,malign,"해로운, 악의가 있는|악성인|헐뜯다, 중상하다","evil, harmful, malicious, vicious, detrimental, noxious, nocuous, injurious;malignant, virulent;slander, speak ill of",
+34,frugal,"절약하는, 검소한",thrifty; economical; parsimonious; sparing; saving,Mary is so frugal that absolutely nothing is ever wasted by her.
+35,yield,"산출하다, 이익을 낳다, 결과를 초래하다|양보하다, 굴복하다, 포기하다|산출, 생산액, 생산량|보수, 이익 배당",bring forth; bring in; produce; cause; give in to; surrender; capitulate; output; reward; profit; dividend,The talk between labor and management yielded no definite results.
+36,demise,"죽음, 사망|(제도, 사상, 기업 등의) 종말, 소멸|유증, 권리 양도, (왕위의) 양위|사망하다, 유증하다, 양도하다","death, decease, passing (away);disappearance, termination;testation, bequest",
+37,estrange,"사이를 멀어지게 하다, 이간질하다","alienate, disaffect, split up",
+38,detrimental,"손해를 입히는, 불이익의, 해로운(to)|해로운 사람(것)",harmful; damaging; deleterious; injurious; pernicious,"Bacteria can be both detrimental and helpful to human beings, depending on the specific type and effect."
+39,plausible,"(말, 진술 등이) 그럴듯한, 그럴싸한",probable; acceptable; specious,
+40,hideous,"소름 끼치는, 섬뜩한, 무서운|극악한; 불쾌한, 가증스러운","dreadful, ugly, grim, grisly, horrible, lurid; repulsive, heinous, atrocious, villainous, diabolic, fiendish, flagrant, infernal, hellish, wicked",
+41,culpable,"유죄의|비난할 만한, 과실이 있는","guilty, censurable, blameworthy, reproachable",
+42,proliferate,"급증시키다, 확산시키다|증식하다",reproduce rapidly; multiply; increase; upsurge; diffusion; multiplication; propagation,Today poetry is recited by Bin Laden and proliferates on jihadi Web sites.
+43,distribute,"분배하다, 배당하다, 배포하다|(골고루) 퍼뜨리다, 뿌리다",hand out; release; dispense; apportion; assign; allocate; allot; divide; disseminate; spread; disperse; scatter,
+44,reprehensible,(행위가 도덕적으로) 비난받을 만한,"blameworthy, heinous, blamable, reproachable",
+45,counterfeit,"위조의, 가짜의, 모조의, 사이비의|위조 물건, 모조품|모조하다, 흉내 내다, 비슷하게 하다",spurious; forged; feigned; bogus; forgery; fake; sham; phony; imitate; mimic; copy; simulate; emulate,
+46,arrogant,거만한|오만한|건방진,haughty; pompous; supercilious; insolent; stuck-up; impudent; imperious; conceited,An arrogant attitude comes from lack of restraint.
+47,salvage,구출하다|(침몰선을) 인양하다|(폐물을) 이용하다|구조,save; retrieve; extricate; rescue; succor; recover; lifesaving,"The ship was lying in deep water, but they managed to salvage some of its cargo."
+48,haughty,"오만한, 거만한, 건방진","arrogant, supercilious, impertinent, impudent, impolite, insolent, rude, saucy",
+49,vain,"헛된, 무익한, 헛수고의|자만심이 강한, 허영적인, 뽐내는","futile, void, fruitless, resultless, profitless, bootless;fruitlessly, without result;conceited, overproud, vainglorious, haughty",
+50,reprimand,꾸짖다|징계하다|징계|비난|질책,reproach; blame; scold; reprove; rebuke; chide; censure; reprehend; condemn; denounce; berate; castigate; chastise; punish; objurgate; discipline; criticism; reproof; condemnation; reprobation,Agnes reprimanded her son for driving too fast and getting a speeding ticket.
+51,dilapidated,(건물이) 낡아빠진|허름한,disordered; worn-out; run-down; ruined,The hotel we stayed in was really dilapidated.
+52,acquaint,"친숙하게 하다, 알게 하다|알리다, ~에게 소개하다","familiarize, make familiar, inure oneself to;apprise, inform",
+53,compromise,"타협, 절충, 화해|절충안, 절충(중간물)|(명예·평판 등을) 위태롭게 함|타협시키다, 화해시키다|(명성 등을) 더럽히다, 손상하다|타협하다, 화해하다|굴욕적으로 양보하다",concession; give-and-take; arrangement; composition; entente; reconcilement; middle course; conciliate; reconcile; defile; taint; disgrace; blemish,The best way to avoid conflict is to compromise.
+54,grudge,"원한, 앙심, 유감|샘내다, 못마땅해 하다, 불만을 품다|인색하게 굴다, ~하기 싫어하다","rancor, spite, enmity, animosity, malice, ill will, resentment;envy, begrudge;reluctant, indisposed",
+55,offset,상쇄하다|차감계산하다|(장점이 단점을) 벌충하다|상쇄하는 것|오프셋 인쇄,balance; counterbalance; make up for; compensate for,The company raised its prices to offset the increased cost of materials.
+56,precarious,"불확실한, 운에 맡기는|위태로운|근거가 빈약한, 확고하지 못한",unstable; insecure; uncertain; hazardous; at risk; perilous; unsafe; weak; unfounded; groundless; baseless,The establishment of apartheid created a precarious situation in Brazil.
+57,mutual,"상호의|서로 관계있는, 상관의|공통의, 공통의",reciprocal; bilateral; common,
+58,ignominious,"불명예스러운, 수치스러운","disgraceful, discreditable, degrading, dishonorable, inglorious, ignoble, shameful",
+59,implement,"(약속·계획·제도 등을) 이행하다, 실행하다|필요한 권한을 주다, 효력을 주다|도구, 용구, 기구|수단, 방법|대리인",execute; start; put into practice; carry out; fulfill; perform; effect; enforce; bring about; empower; authorize; vest; tool; device; instrument; apparatus,The meat company implemented a new advertising plan for low-fat beef.
+60,conservative,보수적인|보수주의자,standpatter; nonprogressive; preserve; save; keep intact; maintain,They are more moderate than either liberal or conservative.
+61,amalgam,"혼합물, 결합물","combination, mixture, blend, fusion, medley, potpourri, melange, compound, concoction",
+62,plagiarism,표절|도용|표절물,piracy; crib,Plagiarism is the use of another person’s ideas or expressions in your writing without acknowledging the source.
+63,ramification,"가지, 지류|분기, 세분화|예기치 못한 결과, 영향","branch, consequence, result",
+64,reconcile,"융화시키다, 조화시키다|화해시키다, (분쟁 등을) 중재하다, 조정하다|(수동) 스스로 체념하게, 만족하게 하다",harmonize; conform; coordinate; attune; arbitrate; mediate; make up; pacification,
+65,impulsive,"(순간적인) 감정에 이끌린, 충동적인",impetuous; unpremeditated; spontaneous; on a whim; whim,
+66,ominous,"불길한, 나쁜 징조의|(~의) 징조가 되는|험악한",inauspicious; portentous; dire; fateful; baleful; ill-omened; ill-boding; ill-fated; threatening; boding; portent; foreboding; premonition; presentiment,
+67,adversity,"불운, 불행, 역경, 재난","misfortune, mischance, mishap, bad luck, unfortunateness, hardship, trouble, disaster",
+68,solicit,"(돈,도움,의견을) 간청하다,구걸하다|(매춘부가) 호객행위를 하다","ask for, entreat, beg for, petition, implore, beseech, supplicate, tout, accost, hook",
+69,intrinsic,"본래 갖추어진, 내재하는, 본질적인","inherent, underlying, immanent, internal, innate, essential, quintessential",
+70,precaution,"사전 대책, 예방 조치|피임","measures, caution;contraception",
+71,legitimate,"합법적인, 적법의, 정당한|합리적인, 이치에 맞는|법률혼의 부모 사이에 태어난, 혼생자의|합법화하다",justifiable; legal; lawful; licit; proper; reasonable; license,
+72,aberrant,도리를 벗어난|비정상적인|돌연변이,deviant; erratic; abnormal; anomalous; eccentric; mutant; freak; weirdo,We notice that alcohol and drugs are a major factor influencing aberrant behavior.
+73,exacerbate,"(고통, 병, 원한 등을) 악화시키다",aggravate; worsen; exasperate; add insult to injury,
+74,obstinate,"완고한, 고집 센, 다루기 힘든|(병이) 난치의",stubborn; determined; mulish; unyielding; bigoted; pertinacious; persistent; tenacious; dogged; fixed; unbending; recalcitrant; bullheaded; stiff-necked; inelastic; incurable; refractory,
+75,refute,"논박하다, 반박하다|(남의 발언이) 그릇됨을 증명하다",disprove; confute; contradict; gainsay; oppugn; retort; rebut; prove false; impugn,
+76,deduct,"빼다, 공제하다|(가치 등이) 떨어지다",subtract; take away; infer; surmise; conjecture,
+77,rehabilitation,"(장애자의) 재활, (범죄자의) 갱생|(건물의) 재건",restoration,
+78,abstain,"삼가다, 절제하다, 끊다|기권하다, 회피하다","hold back, refrain, avoid, constrain",
+79,prohibit,"(~하는 것을) 금하다, 금지하다|(사물이) 방해하다, 불가능하게 하다",forbid; ban; bar; disallow; outlaw; prevent; hinder; impede; hamper,Smoking is prohibited in the library.
+80,explicit,명백한|분명한|노골적인,clear; distinct; candid; outspoken; blatant; obvious,The instructions he had left regarding his burial was very explicit.
+81,abhor,"소름 끼칠 정도로 싫어하다, 질색하다",hate; detest; loathe; despise,
+82,superfluous,"불필요한, 필요 이상의","unnecessary, needless, excessive, redundant, superabundant",
+83,converge,"(한 점에) 모이다, 집중하다|(나뉘어진 것이) 한데 모아지다, 수렴되다",gather; concentrate; meet; join,
+84,eminent,저명한|훌륭한|지위가 높은|돌출한,prestigious; distinguished; illustrious; prominent; lofty; notable; famous; well-known; outstanding,He is one of the most eminent scientists in the world today.
+85,succumb,"유혹에 넘어가다, 굴복하다|쓰러지다, 죽다","surrender, yield to, give in (to), submit, capitulate, knuckle under, buckle under;give way, perish, decease, die, expire",
+86,enunciate,"(또렷이) 발음하다, (생각을) 명확히 밝히다","articulate, pronounce, enounce, vocalize",
+87,conspicuous,"두드러진, 눈에 잘 띄는|저명한",noticeable; prominent; eminent; prestigious; distinct; famous; distinguished; celebrated; illustrious; notable; noted; big-name; remarkable; outstanding; well-known,"In China, where black hair is the norm, her blonde hair was conspicuous."
+88,benign,"상냥한, 친절한|자애로운|(기후, 풍토가) 좋은, 온화한|(병 등이) 양성인",kindly; gentle; obliging; favorable; benevolent; affable; genial; engaging; amiable; temperate; mild; clement,
+89,stingy,"인색한, 쩨쩨하게 구는|적은, 부족한",ungenerous; parsimonious; miserly; penurious; penny-pinching; niggard; scanty; meager; parsimony,
+90,illegible,"읽기 어려운, 판독하기 어려운",too hard to read; unreadable; indecipherable,The ink has faded with time and so parts of the letter were illegible.
+91,adequate,"(특정한 목적이나 필요에) 충분한, 적절한",suitable; sufficient; ample; relevant; appropriate; proper,
+92,surreptitious,남몰래 하는|남의 눈을 속이는|은밀한,secret; clandestine; covert; stealthy; furtive,He started making surreptitious visits to the pub on his way home.
+93,refrain,"그만두다, 삼가다, 자제하다|후렴, 자주 반복되는 말, 불평",stop; quit; cease; abstain; restrain; constrain; forbear; hold oneself back; abandon; complaint; abstention; abstinence,
+94,arid,마른|습기가 없는|불모의|(사상 등이) 무미건조한|재미없는,dry; barren; sterile; jejune; unproductive; fruitless; unfruitful; infertile; uninteresting; dull; insipid,Deserts are arid land areas where more water is lost through evaporation than is gained through precipitation.
+95,exonerate,(혐의 등을) 무죄임을 입증하다| (의무 등에서) 면제하다,"acquit, vindicate, exculpate; release, exempt",
+96,appalling,"소름 끼치는, 무시무시한|지독한, 형편없는",frightening; dreadful; terrible; very bad; abysmal; dire,
+97,decimate,(전쟁·질병 따위가) 많은 사람을 죽이다|대량으로 파괴하다,reduce; annihilate,The disease decimated half of the villagers.
+98,corollary,"(~의) 필연적 결과, 당연한 귀결|추론",result; consequence; outcome; aftermath,Higher prices were a corollary of the two companies' agreement not to compete.
+99,conformity,"(사회관습이나 법률에) 따름, 순응|유사, 적합, 일치, 조화",agreement with customs or rules; conformance; compliance; abidance; accord; accordance; adjust to; comply with,
+100,vestige,자취|흔적,trace; remaining sign,These upright stones are the vestiges of some ancient religion.
+101,undaunted,"(어려움 등을) 겁내지 않는, 두려워하지 않는",fearless; intrepid; unscared; dauntless,
+102,acclaim,"갈채하다, 환호하다, 찬양하다|갈채, 환호",praise; hail; laud; applaud; cheer; praise a person to the skies; applause; ovation; cheer; renowned,
+103,ambivalent,반대감정이 병존하는|양면가치의|이도저도 아닌|어떻게 할지 결정하기 애매한,contradictory; equivocal; unsure; uncertain,She is ambivalent about getting married.
+104,onset,"(싫은 것의) 시작, (병의) 발병|습격, 공격","beginning, starting, commencement, outset, initiation, inauguration, embarkation;attack, assault, raid, aggression, onslaught",
+105,amicable,"우호적인, 평화적인","friendly, cordial, amiable, favorable, hospitable, fraternal",
+106,nonchalant,"태연한, 무관심한, 냉담한",indifferent; unconcerned; insouciant; indifference,
+107,burgeoning,"급증하는, 급성장하는","flourishing, growing, quickly developing, soaring, surging, blooming",
+108,assiduous,"부지런한, 근면한|끈기있는, 끈질긴",diligent; industrious; sedulous; studious; zealous; operose; patient; indefatigable; unflagging; tireless,
+109,stringent,"(규칙 등이) 엄중한, 엄격한|(재정상태가) 긴박하게 돌아가는, 긴축의",strict; rigorous; rigid; stern; severe; exact; austere; hard-and-fast,
+110,oblivious,주위의 환경에 의식하지 못하는|염두에 두지 않는,unheeding; unaware; forgetfulness; amnesia; lethe; coma,"Absorbed in my work, I was totally oblivious of my surroundings."
+111,tranquility,"평온, 고요함, 정적",calmness; peacefulness; equanimity; silence; stillness; quiet; quietude; hush; placidity; serenity,
+112,absurd,"어리석은|우스꽝스러운|불합리한, 모순된, 터무니없는|부조리, 불합리",ridiculous; foolish; ludicrous; irrational; stupid; silly; imbecilic; bubbleheaded; preposterous; illogical; unreasonable,
+113,laconic,"(말이나 표현이) 간결한, 간명한","terse, succinct, concise, pithy, curt, simple",
+114,acquiesce,"잠자코 따르다, 묵인하다",consent; agree; accept; accede; assent; approve of; connive,"Though I was not sure what I really liked to do, I acquiesced in his plan to go fishing."
+115,volatile,"변덕스러운, 불안정한|휘발성의, 증발하기 쉬운, 폭발성의",capricious; unstable; fluctuating; whimsical; mercurial; fickle; crotchety; mutable; vagarious; eruptive,
+116,impervious,"물, 공기 등을 통과시키지 않는|~에 영향받지 않는, 좌우되지 않는","impenetrable, impermeable, resistant, unaffected, insusceptible, invulnerable, immune",
+117,disparity,"서로 다름, 차이|불균형, 불일치",difference; inequality; discord; disagreement,The disparity in their ages made no difference at all.
+118,mishap,"(가벼운) 사고, 재난, 불상사","misfortune, mischance, unlucky accident",
+119,dearth,"기근,식량부족|결핍,부족","famine, starvation, scarcity, deficiency, want, lack, shortfall, insufficiency, inadequacy, scantiness",
+120,appease,"(원하는 것을 주어서 화를) 달래다, 진정시키다",make quiet or calm; soothe; placate; mitigate; mollify; calm down; comfort; propitiate; allay; assuage,
+121,intractable,"고집스러운, 완고한|(병이) 고치기 어려운",difficult to handle; unruly; stubborn; recalcitrant; determined; unyielding; bigoted; tenacious; pertinacious; persistent; refractory; fixed; dogged; unbending; inelastic; bullheaded; stiff-necked; perverse; obdurate; mulish,
+122,vie,"우열을 다투다, 경쟁하다","compete, contend, contest, emulate, rival",
+123,miserly,"구두쇠 같은,인색한","stingy, parsimonious, niggardly, frugal",
+124,stigma,"치욕, 오명, 오점|(죄수의) 낙인|(병의) 징후, 증상, 반점",disgrace; feeling of shame; humiliation; blot; stain; smear; blemish; brand; symptom; sign; mark; spot; macula; blotch; speck; speckle; dot; mottle; punctum; birthmark,
+125,indigenous,"(물건이나 병이) 지역 고유의, 토착의|타고난, 생득적인",native; endemic; aboriginal; innate; inborn; inbred; congenital; natural; inherent; inherited,Tobacco is one of the indigenous plants which the early explorers found in this country.
+126,clandestine,"은밀한, 암암리의, 남몰래 하는","covert, secret, surreptitious, stealthy, furtive, creeping, undercover, under-the-table, hush-hush",
+127,sojourn,묵다|일시 체류하다|(일시적인) 체류|체재,stay; lodge; abide; reside temporarily; brief stay; visit,They sojourned at the hotel for a week.
+128,periphery,"주위, 주변, 바깥둘레|(the ~s) (정치의) 소수파, 이단",fringe; perimeter; girth; circumference; a nongovernment party; the Outs; minor; marginal,
+129,denounce,(공적으로) 맹렬히 비난하다|(불법적인 활동을) 고발하다,"condemn, execrate, arraign, censure, reproach, reprove, rebuke, blame, criticize, charge, impugn, inveigh;charge, accuse, prosecute, indict, impeach",
+130,exuberant,"(원기, 열정, 기쁨 등이) 넘쳐흐르는, 열정적인|(식물 등이) 무성한, 풍부한",overflowing; excited; ebullient; passionate; enthusiastic; ardent; fervid; fervent; luxuriant; rank; plentiful,
+131,accuse,"고발, 기소하다|비난하다",charge; indict; prosecute; arraign; blame; criticize; condemn; reproach; censure; denounce,
+132,dissuade,(설득하여) 단념시키다,"deter, discourage, prevent",
+133,tentative,"시험 삼아 하는, 임시의, 잠정적인|주저하는, 불확실한, 모호한|시험, 시도, 시안","temporary, provisional, casual, trial, experimental, preliminary, contingent;hesitant, irresolute, vacillating, precarious, shaky, vague, ambiguous;workup",
+134,recede,"(서서히) 물러나다, 멀어지다|(기억 등이) 희미해지다, 감퇴하다|(가치나 열 등이) 떨어지다, 감소하다",retreat; withdraw; draw back; pull back; ebb; abate; decline; go down,
+135,resolve,"결심하다,결정하다,의결하다|(문제 등을) 풀다,해결하다,해명하다|분해하다,용해하다|(병이) 자연 치유하다|결심,결의,결단력","determine, decide, settle, solve, disentangle, explain, melt, recover, recuperate, determination",
+136,conceive,"보통 상상하다, 새로운 것을 생각해 내다, 창안하다|아이를 가지다, 임신하다","think of, believe, consider, imagine, devise;be pregnant",
+137,impasse,"교착상태, 답보상태|막다른 골목, 궁지","deadlock, dilemma, standoff, gridlock;dead end, blind alley, cul-de-sac, stalemate",
+138,luminous,빛나는|반짝이는|총명한|이해하기 쉬운|명쾌한,shining; glowing; radiant; bright; lucid; clear,Charles Lamb’s works reveal profound scholarship and are written in a luminous style.
+139,deliberate,"고의의, 계획적인|신중한, 사려 깊은|심사숙고하다","planned, intentional, designed, willful, schemed, calculated, premeditated, thoughtful, considerate, prudent, meditative, heedful, attentive, consider, ponder, meditate, speculate",
+140,extricate,"(위기 등에서) 구해내다,탈출시키다","free, salvage, set free, rescue, deliver",
+141,pretext,"구실, 변명, 핑계","excuse, subterfuge, pretense;under the guise, cover, pretense",
+142,prodigious,"(놀라울 정도로) 엄청난, 거대한|경이로운",huge; vast; enormous; extraordinary; marvelous,
+143,perjure,선서 후에 위증하다,"bear false witness, forswear",
+144,tenable,"(공격, 비평 등을) 방어할 수 있는|조리 있는|(특정 기간) 유지되는",endurable; defendable; defensible; logical; coherent; well-founded; maintained,
+145,diminish,"줄다, 감소하다|줄이다",decrease; attenuate; lessen; reduce,
+146,condone,"용납하다,묵인하다","pardon, overlook, excuse, forgive, turn a blind eye to, wink at",
+147,anticipate,"기대하다, 고대하다|선수 치다, 미리 예방하다, 앞지르다",expect; look forward to; foresee; predict; forestall,
+148,ample,"(남을 정도로) 충분한,풍부한|(몸집이나 크기가) 큰,(집이) 넓은","sufficient, affluent, adequate, opulent, abundant, numerous, profuse, copious, plentiful, plenteous, sizable, vast, spacious, commodious",
+149,inordinate,지나친|과도한|무절제한,excessive; immoderate; exorbitant; undue; intemperate,The workers made inordinate demands.
+150,inscrutable,"(사람이나 표정이) 헤아릴 수 없는, 불가해한","incomprehensible, enigmatic, mysterious, unfathomable, cryptic, untraceable, inexplicable",
+151,reciprocal,"상호 간의, 호혜적인, 보답의|상당하는, 대응하는|상반하는",mutual; exchanged; give-and-take; corresponding; correlative,
+152,exorbitant,과도한|터무니없는,excessive; too high; inordinate; expensive; extravagant; unreasonable; extortionate; preposterous,They charged me an exorbitant price for it.
+153,spur,"박차를 가하다, 격려하다, 자극하다|박차, 자극, 격려","galvanize, stimulate, encourage, promote",
+154,officious,"참견하기 좋아하는, 주제넘게 나서는|비공식의, 솔직한","obtrusive, intrusive, meddlesome, meddling, prying, interfering;informal",
+155,endemic,그 지방 특유의|풍토성의|지방병|풍토병|생물 고유종,native; local; indigenous; aboriginal,"In certain tropical areas, malaria is an endemic disease."
+156,meager,빈약한|불충분한|살이 없는|야윈,scanty; poor; paltry; insufficient; gaunt; emaciated,The meal he served was rather meager.
+157,equitable,공평한|공정한|정당한,impartial; unbiased; fair; just; square; due,The report refers to a more equitable distribution of wealth.
+158,secular,"이승의, 속세의, 현세의, 비종교적인|(종교인에 대비해) 속인",worldly; earthly; mundane; terrestrial,Religion is becoming more and more secular.
+159,intact,손대지 않은|손상되지 않은|완전한,undamaged; unimpaired; untouched; whole; unbroken,He lived on the interest and kept his capital intact.
+160,revoke,"명령, 약속, 법 등을 취소, 철회하다|법령을 폐지하다, 무효로 하다","withdraw, retract, overturn, cancel;repeal, abrogate, rescind",
+161,disperse,"흩뜨리다, 흩어지다|(군중 등을) 해산시키다|(구름 등을) 흩어지게 하다, 흩어지다",scatter; disseminate; spread; vanish; dispel; disband; break up,
+162,deter,방해하다|그만두게 하다|단념시키다|억제하다,hinder; prevent; obstruct; hamper; thwart; preclude; impede; clog; disturb; interfere; discourage; dissuade; inhibit; restrain,The heavy rain did not deter people from coming to the charity concert.
+163,keen,"간절히 ~하고 싶은, 좋아하는|활동, 사상 등에 열정적인, 열렬한|날카로운, 감각이 예민한, 명민한|몹시 추운, 고통이 심한, 통렬한, 강한|구어 훌륭한, 멋진|장송가, 통곡","eager about, enthusiastic;ardent, passionate, fervent, fervid, vehement, zealous;sharp, acute;pungent, acrid, incisive, trenchant, intense;great, dandy, groovy;dirge",
+164,divulge,"(비밀 따위를) 누설하다, 폭로하다, 밝히다",reveal; disclose; betray; expose; unveil; uncover; unearth; let out; let on,
+165,exponent,"(사상·신념 등의) 주창자, 지지자|대표적인 인물, (~의) 전형, 지침, 모범|(수학) 지수","supporter, initiator, advocator, paragon, model, exemplar, prototype, archetype",
+166,viable,"(계획 등이) 실행 가능한, 실용적인|(경제가) 성장할 수 있는, (신생아가) 살아갈 수 있는",effective; feasible; workable; practicable; executable,"The infant, though prematurely born, is viable and has a good chance to survive."
+167,nimble,"손이나 동작이 빠른, 날렵한|영리한","agile, quick-moving, spry;sharp, smart, keen, quick-witted",
+168,apprehend,뜻을 이해하다|깨닫다|감지하다|붙잡다|체포하다|걱정하다,understand; comprehend; catch; grasp; get; make out; appreciate; arrest; seize; capture; take into custody; round up; worry; care about; be afraid for; be anxious about; feel anxiety; anticipate,The police apprehended the middle-aged man armed with a shot gun.
+169,profound,"(영향·느낌·경험·병 등이) 엄청난, 깊은| (지식·이해·질문 등이) 깊이가 있는[심오한]|심연; 심해; 깊은 곳","deep, abysmal, intense; abstruse, recondite, insightful, erudite; deep sea, abyss",
+170,lavish,"낭비벽이 있는, 사치스러운, 무절제한|아끼지 않는, 후한|풍부한, 충분한, 넉넉한, 남아도는|(아낌없이) 주다, 낭비하다",prodigal; extravagant; wasteful; thriftless; profligate; spendthrift; dissipative; squandering; generous; profuse; liberal; warm; opulent; sufficient; copious; redundant; squander; waste,
+171,setback,"일 진행의 걸림돌, 차질|좌절, 실패","frustration, letdown, discomfiture, hold-up, hitch, snag",
+172,inundate,"(주로 수동) 범람시키다, 물에 잠기게 하다|(장소에) 몰려오다, 밀어닥치다, 쇄도하다",flood; overflow; engulf; mob; throng; come in flocks; overwhelm; deluge,
+173,nominal,"명목상의, 명칭상의|아주 적은, 근소한, 하찮은",titular; in name only; figurehead; insignificant; slight; trivial; trifling,
+174,dread,"공포, 불안; 무서운 사람|무서워하다, 두려워하다","fear, horror, apprehension",
+175,loathe,"몹시 싫어하다, 질색하다","dislike, detest, abhor, hate",
+176,delicate,"연약한, 깨지기 쉬운|(일·문제·상황이) 다루기 어려운, 민감한|(냄새·빛깔·맛이) 미묘한, 고운","feeble, fragile, frail, breakable;sensitive;subtle",
+177,prosaic(al),"평범하고 재미없는, 지루한|산문(체)의","boring, tedious, dull, insipid, pedestrian, prosy, monotonous, humdrum",
+178,riveting,"(영·구어) 매혹적인, 매우 흥미로운","enthralling, fascinating, very interesting; engross in",
+179,placate,"사람을 달래다, 위로하다, 진정시키다",soothe; mollify; appease; comfort; pacify; calm down; propitiate; lull; allay; assuage,"Unwittingly I had aroused anger in my best friend, and I wanted to placate him."
+180,desultory,"(말이나 행동이) 두서없는, 종잡을 수 없는","unmethodical, random, rambling, discursive, excursive, digressive, unconnected",
+181,deride,비웃다|놀리다|바보 취급하다,ridicule; mock; laugh at; make fun of; scoff; scorn; sneer; gibe; jeer; taunt,The thoughtless children derided the different speech of the new boy.
+182,intermittent,"간헐적인, 때때로의|단속적인",recurrent; sporadic; occasional; periodic; fitful; spasmodic; periodically; occasionally,
+183,colossal,"거대한|(수량 등이) 엄청난, 어마어마한",gigantic; prodigious; huge; monstrous; enormous; immense; mammoth; stupendous; giant; titan,
+184,sobriety,술 취하지 않은 상태|맨 정신|절제된 생활|진지함,sanity; straight living; temperance; abstinence; abstemiousness,He was given a field sobriety test by officers.
+185,pretentious,"(사람이) 허세 부리는, 가식적인",pompous; showy; ostentatious,
+186,grueling,"(일 등이) 대단히 힘 드는, 녹초로 만드는","extremely difficult, arduous, exhausting, strenuous, laborious, backbreaking",
+187,squander,"(돈·시간·기회 등을) 낭비하다, 탕진하다|흩어지다; 산재하다|낭비; 산재","waste, prodigalize, dissipate; disperse, scatter",
+188,obtrusive,"튀어나온, (보기 싫게) 눈에 띄는|참견하고 나서는, 주제넘은","protruding;officious, blatant, interfering, intrusive, meddlesome, meddling",
+189,articulate,"똑똑히 발음하다, 명료하게 표현하다|(관절을) 잇다, 유기적으로 연결되다|(생각을) 잘 표현하는, (말이) 또렷한","enunciate, pronounce, voice, vocalize, concatenate, integrate, eloquent, distinct, perspicuous",
+190,menace,"협박, 위협, 공갈|위협적인, 위험한 존재|위협하다, 협박하다",threat; blackmail; intimidation; threaten; browbeat; intimidate; threatening; intimidating,
+191,imperative,"반드시 해야 하는, 필수적인|긴급한, 즉시 처리를 요하는|명령적인, 단호한|명령법|(정세에 따라 요구되는) 책무, 요청",necessary; inevitable; unavoidable; inescapable; urgent; pressing; exigent; emergent; peremptory; coercive; demand; duty; need; obligation; responsibility,
+192,prosperous,"번영하는,부유한,성공한","thriving, affluent, wealthy, flourish, thrive",
+193,drastic,"격렬한, 맹렬한|철저한, 과감한, 대폭적인, 급격한|극약",violent; harsh; extreme; intense; fierce; furious; severe; vehement; impetuous; dramatic; radical; all-outer; out-and-out; right-down; straight-out; total; utter,
+194,impeccable,"결점 없는, 나무랄 데 없는|죄과실이 없는",flawless; faultless; immaculate; irreproachable; innocent; complete; spotless; unsullied; stainless; taintless,
+195,confront,힘든 상황에 직면하게 하다|문제나 곤란한 상황에 당당히 맞서다,"encounter, front;be faced with, come up against;deal with",
+196,fastidious,"까다로운, 깐깐한, 가리는|세심한, 지나치게 꼼꼼한",meticulous; fussy; squeamish; particular; overnice; choosy; prim; picky; finical; prissy; overscrupulous; overcareful,
+197,permeate,"(액체, 냄새, 연기 등이) 배어들다, 스며들다|(사상 등이) 퍼지다, 영향을 미치다",pass through; penetrate; impregnate; infiltrate; osmose; percolate; soak; imbue; spread into; affect; penetrate,
+198,sinister,"불길한, 재수 없는|사악해 보이는, 음흉한|(의학) 왼쪽의","disastrous, unlucky, doomful, baleful, inauspicious, ominous, portentous;evil, wicked, nefarious, iniquitous, vicious, malevolent, malicious, vile",
+199,taciturn,"말 없는, 말이 적은, 과묵한",reticent; quiet; reserved; laconic; short-spoken,
+200,succulent,"(과일 등이) 즙이 많은, 물기가 많은|매우 흥미로운","juicy, sappy, moist;interesting, exciting, enjoyable, riveting",
+201,assess,(재산·가치 등을) 평가하다|사정하다|부과하다,appraise; value; estimate; evaluate; weigh; rate; impose; levy,There are a few criteria scientists use to assess causation.
+202,auspicious,"길조의, 상서로운, 전도가 밝은",lucky; fortunate; favorable; propitious; fortuitous; promising,
+203,atrocity,"(보통 pl.) 잔인한 행위|흉악, 잔학","brutalities, barbarities, flagrancy",
+204,assume,"(사실일 것으로) 추정하다, 상정하다|~인 체하다, 가장하다|(사물의 특질, 양상을) 띠다, 취하다|(권력, 역할, 책임을) 떠맡다, 장악하다|주제넘게 나서다, 거만한 태도를 취하다",presume; suppose; presuppose; postulate; surmise; put on; feign; affect; disguise; pretend; take on; adopt; take over; undertake; usurp,
+205,epitome,"(the ~) 전형, 전형적인 예|줄거리, 발췌, 요약",essence; quintessence; synopsis; summary; compendium; abstract; conspectus; outline; sketch; typify; exemplify; embody; encapsulate; summarize; condense; digest; abridge,
+206,terse,"(말이나 표현이) 간결한, 짧고 무뚝뚝한","succinct, concise, brief, laconic, pithy, simple, compact, brusque, blunt, curt",
+207,perpetual,"영속하는, 끊임없는|계속해서 반복되는",constant; everlasting; unceasing; incessant; continual,That was a perpetual problem.
+208,impair,"(가치·힘·건강 등을) 약화시키다, 해치다|악화되다, 줄다",make worse; damage; undermine; worsen; aggravate; exacerbate; injure; harm; diminish; languish; detriment,Studies have shown that stress can impair your immune system.
+209,acute,"(끝이) 뾰족한|(감각이) 예리한|(통증, 감정이) 격렬한|(상황이) 심각한|(병이) 급성의",cutting; sharp; edged; keen; shrewd; violent; furious; severe; vehement; incisive; impetuous; drastic; intense; serious; crucial; chronic; keenly; strongly; vehemence; sharpness,
+210,agitate,"(마음을) 교란시키거나 동요시키다|선동하다, 여론을 환기하다",disturb; roil; perturb; stir up; instigate; abet; incite; set on; inflame; nervousness; frenzy; commotion,
+211,promulgate,"(법률 등을) 선포하다, 공표하다, 널리 알리다","officially declare, announce, make known, popularize, proclaim, exclaim;proclamation, declaration, announcement",
+212,culprit,"범인, 죄인|범죄용의자, 형사 피고인|(문제나 나쁜 상황의) 원인",guilty person; offender; the accused; malefactor; cause,
+213,bargain,"싸게 산 물건,턱없이 싼|매매 계약,합의,흥정|흥정하다,값을 깎다|기대하다,예상하다","good buy, good deal, deal, agreement, contract, compact, negotiation, haggle, expect",
+214,occupation,"직업, 업무, 종사, 재직기간, 일기|점유, 거주|점령, 점거","walk of life, job, profession, career, vocation;possession, residence;populate, dominate, engage",
+215,inhibition,"금지, 금제|억제, 자제력, 꺼리낌",prohibition; ban; restraint; constraint; abstinence; hinder; constrain; refrain; abstain; hold oneself back,
+216,blatant,"노골적인, 뻔뻔스러운|뻔한, 명백한","obvious, obtrusive;flagrant, conspicuous, overt",
+217,substitute,대신하다|대체하다|대리인|대용품,replace; supplant; deputize; surrogate; replacement; sub; fill-in,We substituted this new system for the old one.
+218,revision,"개정, 개정판, 교정, 수정, 정정, 개역|시험을 위한 복습, 시험공부","reexamining and improving, amendment, rectification, correction",
+219,opulent,"부유한, 풍부한|호화로운, 사치스러운, 화려한",wealthy; extremely rich; well-off; affluent; plentiful; plenteous; luxurious; lavish; prodigal; sumptuous; affluent,
+220,ransack,"집, 호주머니 등을 샅샅이 뒤지다|빼앗다, 약탈하다","scour, search thoroughly, comb, rummage;rob, loot, plunder, despoil, pillage, foray",
+221,deteriorate,질을 나쁘게 하다|악화시키다|타락시키다,adulterate; aggravate; erode; contaminate; degenerate; corrupt; degrade; deprave; maculate; taint; become worse; regress; obsolesce; retrograde,The new government is deteriorating the quality of education more and more.
+222,docile,"온순한, 유순한, 다루기 쉬운","easily-handled, easy to manage, compliant, obedient, submissive, meek, ductile, tractable, pliable",
+223,condense,"요약하다, 간략하게 하다|농축하다, 농축되다|(기체를) 액체화하다",abbreviate; summarize; epitomize; brief; digest; sum up; abridge; simplify; shorten; curtail; encapsulate; compress; concentrate; enrich; liquidize,
+224,intervene,"중재하다; 간섭하다, 개입하다| (방해되는 일이) 생기다","intercede, mediate, arbitrate, intermediate; interfere, interpose, meddle, step in; come between, interrupt, happen, occur",
+225,attribute,~의 탓으로 하다|~의 작품으로 돌리다|속성|특성,ascribe; accredit; impute; owe; characteristic; properties; traits; quality,The tight-fisted man falsely attributed his failure to the lack of loyalty among his friends.
+226,incumbent,"의무가 있는, 의무로서 지워지는|현직의, 재직 중의|현직자, 재임자|직위의 현주인, 거주자","obligatory, compulsory, responsible;in-service;current office-holder",
+227,pugnacious,싸우기 좋아하는,"quarrelsome, combative, belligerent, bellicose, contentious, hostile, militant, warlike",
+228,vindicate,(혐의 등의) 무죄임을 입증하다| (자신이나 결정의) 정당성을 입증하다,"exonerate, acquit, exculpate; prove, justify, rationalize",
+229,congregate,"모이다, 집합하다|~을 같이 모으다","flock, assemble, gather together, muster up, come together, aggregate, collect, amass, gather",
+230,fret,"초조해하다, 안달하다|아단법석, 호들갑; 불평","worry about, fuss about",
+231,eligible,"적격의, 적합한|적임자",qualified; competent; capable; fit; fitting; apt; suited; suitable; desirable; appropriate; be entitled to,Manufacturing companies must hire at least 10 workers to be eligible for the tax break.
+232,inquisitive,"탐구적인, 알고 싶어하는, 호기심이 강한|꼬치꼬치 캐묻기 좋아하는|호기심이 강한 사람",curious; questioning; prying; nosy; snoopy,All the children seem to be inquisitive about grown-up affairs.
+233,cultivate,"경작하다, 재배하다; 양식하다|양성[연마]하다; (품성을) 도야하다| (예술·학술 등을) 장려하다| (친구·교제를) 구하다, 깊게 하다","raise, till, plow, crop, produce, farm, plant; develop",
+234,concert,"협조, 제휴, 협력|일치, 조화|음악회, 연주회, 콘서트|~을 계획하다, 안출하다","agreement, accord, correspondence, cooperation, collaboration, harmony, symmetry, balance, scheme",
+235,prudent,"조심성 있는, 신중한|분별 있는",careful; discreet; sensible; measured; cautious; attentive; heedful; wary; alert; regardful; wide-awake; scrupulous; circumspect; considerate; deliberate; reasonable; thoughtful; wisely,It is prudent to wear a thick coat in this kind of weather.
+236,credulous,(남의 말을) 잘 믿는|잘 속는,ready to believe; gullible; overtrustful; unsuspecting; fleeceable; dupable,Most children are so credulous as to swallow everything that their parents say.
+237,reticent,"과묵한, 말을 삼가는","taciturn, reserved, silent, laconic, incommunicative, unforthcoming",
+238,emancipate,"(노예 등을) 해방하다, 석방하다|(나쁜 버릇 등을) 끊다",release; liberate; set free; manumit; give up; abstain from; quit; forgo; leave off,
+239,prolific,(작가가) 다작의|다산의|열매를 많이 맺는,productive; fruitful; fertile; fecund; infertile; sterile; arid; barren; unfruitful; fruitless,
+240,fatuous,"(말이나 행동이) 얼빠진, 어리석은","inane, ridiculous, absurd, foolish, stupid, silly, wooden, distrait, idiotic, imbecilic, asinine, dull-headed, dizzy, doltish, crass",
+241,pseudonym,작가가 본명 대신 쓰는 필명이나 아호 등의 가짜 이름,"pen name, an assumed name",
+242,accomplice,"공범, 방조범",helper; complicity; accessory; conspirator; copartner; confederate; partner in a crime,
+243,novice,"초심자, 신출내기, 풋내기","neophyte, apprentice, beginner, tyro, greenhorn",
+244,sanguine,"붉은, 붉은 핏빛의|혈색이 좋은|명랑한, 낙천적인|붉은 색, 다혈질",red; flush; ruddy; scarlet; rosy; hematic; high-colored; rubicund; florid; optimistic; buoyant; cheerful; gay; merry; jolly; sunshiny; hopeful; upbeat,
+245,comprehensive,"포괄적인, 종합적인, 광범위한",extensive; over-all; inclusive; general; coverall; spacious; cosmic; global; generic; embracive; blanket,
+246,exploit,"(자원이나 기회를) 이용하다, 개척하다|(부당하게) 이용하다, 착취하다|선전하다, 판촉하다|공훈, 공적, 위업",make use of; utilize; explore; take advantage of; abuse; capitalize on; advertise; propagandize; promote; feat; achievement; rip-off,
+247,nebulous,"희미한, 불투명한|모호한, 막연한|성운 모양의, 구름과 같은",hazy; obscure; faint; misty; dim; ambiguous; vague; opaque; cloudlike; vaguely,
+248,resentment,"분개, 분노",anger; indignation; outrage; exasperation; fury; wrath; rage; ire; frenzy; vehemence,
+249,deprivation,"박탈, 몰수|상실|(기본적인 생활 필수품의) 결핍, 궁핍",dispossession; confiscation; forfeiture; seizure; deficiency; loss,
+250,presumptuous,"주제넘은, 건방진, 뻔뻔스러운","impudent, impertinent, insolent, arrogant, presuming, unabashed, unashamed, pert, saucy, cheeky, perky",
+251,detain,(사람을) 기다리게 하다|붙들어 두다|감금하다|(병원에) 수용하다,delay; hold; imprison; confine; keep in custody; incarcerate; intern; immure; hospitalize,They were detained by an accident.
+252,impregnable,난공불락의|(신념이) 확고한,unconquerable; invulnerable; indestructible; invincible; unassailable; unattackable; indomitable,
+253,perfunctory,"(일 처리가) 형식적인, 기계적인|마지못해 하는",superficial; unwilling; cursory; slipshod; routine; mechanical,
+254,precipitate,"마구 재촉하다, 촉진시키다|거꾸로 떨어뜨리다, 팽개치다|서두르다|침전하다, 응결하다|거꾸로 떨어지다|다급한, 경솔한",accelerate; hasten; expedite; impel; propel; speed up; hurry up; urge; cast; hurl; fling; scurry; settle; deposit; sediment; congeal; hasty; suddenly,"Do not be precipitate in this matter, investigate further."
+255,bona fide,"진실된, 진짜의, 진정한|선의의, 성실한|진실하게","genuine, real, sincere",
+256,plight,"곤경, 궁지, 어려운 상태|(고어) 맹세, 약혼|맹세하다, 약혼시키다",hardship; serious condition; quandary; predicament; dilemma; straits; pledge,The sight of beggars on city streets and the plight of the homeless may inspire sympathy but also concern.
+257,attenuate,약화시키다|가늘게 하다|희석시키다|약해지다|가늘어지다,diminish; weaken; reduce; dampen; rarefy; dilute; enfeeble; sap; water down,The artillery could attenuate the force of the attack.
+258,derogatory,"(말·표현이 명예를) 깎아내리는, 경멸적인","contemptuous, rude, pejorative, disparaging, disdainful, scornful, belittling, offensive, dishonouring, defamatory",
+259,console,"위로하다,위문하다|(기계,기기 등의) 제어 장치","comfort, solace, relieve, soothe, placate",
+260,misgiving,"(종종 pl.) 의심, 걱정, 불안감","distrust, solicitude, qualm, anxiety, apprehension, uneasiness, concern, angst",
+261,allege,"(증거 없이) 우겨대다, 강력히 주장하다",assert; aver; maintain; contend; affirm; purport; persist in,
+262,synthesis,종합|통합|합성|인조,combination; mixture; composition,"In a new era, it is necessary for us to achieve a synthesis of traditional and modern values."
+263,adulterate,(음료나 음식에) 불순물을 섞다|(품질을) 떨어뜨리다,spoil; contaminate; maculate; pollute; taint; debase; degrade; deteriorate; corrupt,There were reports that the beer had been adulterated with water.
+264,coincide,"(~과) 동시에 일어나다|(의견이) 일치하다|(성질이) 맞다, 부합하다",occur at the same time as; synchronize; co-occur; agree; concur; accord; be identical,
+265,insidious,"(병 등이) 잠행성의|교활한, 음흉한","furtive, creeping; tricky, cunning, sly, shifty, wily, weaselly, feline, guileful, scheming",
+266,sanction,"재가, 인가, 시인, 허용, 찬성|도덕적 사회적 구속력|법령, 규칙 위반에 대한 제재, 처벌|국제법 위반국에 대한 제재 조치|인가하다, 시인하다, 찬조하다","approval, ratification, validation, approbation;vigor;punishment, chastisement, penalty, infliction;approve, endorse, ratify, permit, allow",
+267,deadlock,"교섭 따위의 막다른 상태, 교착상태","impasse, standstill, standoff, stalemate, dead end, gridlock",
+268,avert,"위험, 파국 등을 피하다, 막다|눈, 생각 등을 돌리다, 비키다",avoid; evade; prevent; ward off; turn aside; look away; turn away,Children are conditioned to avert their eyes to avoid looking directly at the sun.
+269,disdain,"경멸, 경멸감, 모멸|경멸하다, 무시하다, 업신여기다|할 가치가 없다고 생각하다","scorn, raillery, contempt;snub, scorn, disparage, despise, slight, spurn, contemn, look down on;disregard",
+270,blunder,어리석은 실수|어리석게 실수하다|비밀 등을 무심코 입 밖에 내다,"mistake, bungle, error, fiasco, screwup;make a blunder, make a bungle of;put one’s foot in one’s mouth, blurt",
+271,slack,"(속력이) 느려지다|(직무 따위를) 게을리하다|느슨한,늘어진,부주의한|느린,굼뜬,꾸물거리는|(사업이) 부진한,한산한|느슨함,늘어짐,불경기","decelerate, retard, neglect, relax, pretermit, loose, droopy, floppy, dull, slow, sluggish, languid, inactive, depressed",
+272,impetuous,"(기질, 행동 등이) 성급한, 열렬한|(바람, 흐름, 속도 등이) 맹렬한, 격렬한",impulsive; hasty; rash; testy; ardent; fervid; zealous; glowing; enthusiastic; violent; vehement; fierce; furious; severe; rabid; ferocious,
+273,deplete,"고갈시키다, 다 써버리다",use up; exhaust; consume; empty; drain; consumption,
+274,thwart,"훼방 놓다, 방해하다, 좌절시키다","hinder, discomfit, baffle, stymie",
+275,austere,"꾸미지 않은, 간결한|검소한, 소박한, 금욕적인|엄한, 엄격한, 엄숙한",plain; brief; concise; terse; laconic; succinct; economical; frugal; thrifty; parsimonious; ascetic; puritanical; abstemious; abstinent; strict; stern; harsh; rigorous; severe; rigid,"The grey, concrete walls and lack of furniture provided a very austere setting."
+276,fatality,"사망자 수, 치사율|운명을 피할 수 없다는 생각, 숙명론",casualties;determinism,
+277,destitute,"빈곤한, 궁핍한|~이 결핍한, 없는",poor; impoverished; indigent; necessitous; needy; penniless; impecunious; miserable; poverty-stricken; dirt-poor; deprived; devoid of; lacking in,
+278,concise,간단명료한|(책이) 축약된,brief; simple; succinct; terse; laconic,
+279,disgruntled,"불만을 품은, 언짢은","dissatisfied, discontented, displeased, unsatisfactory, disappointed, upset",
+280,aggravate,병이나 상황을 악화시키다|괴롭히다|화나게 하다,deteriorate; worsen; compound; make angry; exacerbate; irritate; annoy; afflict; harass; torment; bother; molest; aggrieve; agonize; infuriate,The lack of rain aggravated the already serious lack of food.
+281,philanthropic(al),"자선의, 인정 많은|박애주의의","benevolent, generous, charitable, kind-hearted, unselfish, altruistic, humanitarian",
+282,contingent,"~에 달려있는, 여부에 따라|불확정의, 우연의, 뜻밖의|파견대, 파병부대","depend on, dependent on;fortuitous, accidental, incidental;detachment, detached force",
+283,vehement,"항의, 반대가 격렬한, 맹렬한","forceful, passionate, furious, rabid, violent, intense",
+284,insolvent,"지불 불능의,파산직전의|지불 불능자,파산자","bankrupt, flat broke, lame duck, goner",
+285,belligerent,"호전적인, 싸우기 좋아하는|교전 중인, 교전국의, 적국의|교전국, 전투원",hostile; warlike; militant; combative; quarrelsome; pugnacious; martial; war-minded; fighting; hawkish; dukes-up; jingoistic; engaged; in a state of hostilities,
+286,dissent,"의견을 달리하다,반대하다|반대,반대 의견","differ, disagree, discord, vary, objection, protest",
+287,favou(r)able,"(상황이나 조건이) 유리한|(의견이나 반응이) 호의적인|(인상이) 좋은, 호감이 가는",auspicious; propitious; preferential; advantageous; positive; approving; praising; commending; likable; agreeable,
+288,punctuality,"시간 엄수, 지체하지 않음",being on time; on time; prompt,
+289,transient,"일시의, 잠깐 머무르는, 덧없는|뜨내기, 단기 체류객",temporary; ephemeral; transitory; momentary,"Contemporary American society is much more transient now; people often move from neighborhood to neighborhood, city to city, and coast to coast."
+290,impute,"(죄, 원인 등을) ~의 탓으로 하다|(성질 등을) ~에게 있다고 생각하다",attribute; ascribe; accredit; owe; shift; shuffle off,It's hard to impute a rise in output to any one factor.
+291,contempt,"경멸, 멸시|모욕",scorn; disdain; mockery; disregard; insult; affront; indignity; slight,George Bernard Shaw expressed his contempt for technological progress when he said that the human race is just interested in finding more efficient ways of exterminating itself.
+292,concoct,꾸며내다|날조하다|섞어서 만들다|조리하다,contrive; forge; invent; fabricate; frame up; cook up; make up; hatch up; blend; mingle; dress,The suspect concocted his preposterous alibi to avoid a murder charge.
+293,elucidate,"(사실 등을) 명료하게 하다, 밝히다|해명하다, 설명하다",clarify; make clear; explicate; shed light on; illuminate; explain; spell out; expound; explanation,
+294,eccentric,"(사람, 행동 등이) 별난, 기이한|기인, 괴짜|기묘한 것",strange; odd; peculiar; idiosyncratic; out of the way; abnormal; unusual; weird; grotesque; bizarre; unconventional; freak; oddity; character; weirdo,
+295,rudimentary,"원리의, 기본의, 기초의|미발달의, 원시적인, 형성기의|발육 부전의",basic; elementary; fundamental; primitive; embryonic; undeveloped; principle; fundament; fundamentals; elements,
+296,drudgery,"(지루하고 따분한) 고된 일, 싫은 일","unpleasant work, travail, moil, toil",
+297,corroborate,"(이론 등을) 확증하다, (증거로) 보강하다","confirm, back up, support, sustain, validate",
+298,circumvent,"(교묘하게 또는 불법적으로) 회피하다|~을 돌아서 오다, ~을 우회하다|(실행, 계획을) 방해하다",avoid; evade; elude; dodge; shun; sidestep; fudge; shirk; skirt around; detour; cramp,
+299,dismay,"크게 실망시키다, 경악하게 만들다|(예기치 않은 결과에 대한) 실망, 경악",discourage; disappoint; dishearten; disquiet; astonish; astound; startle; stun; amaze; consternate,
+300,embody,구체화하다|구현하다|포함하다|통합하다,represent; epitomize; incarnate; personify; concretize; materialize; include; embrace; cover,I tried to embody both good and evil in my painting.
+301,acrimonious,"(태도·말 등이) 통렬한, 신랄한, 험악한","bitter, scathing, acrid, sharp, biting, cutting, poignant, pungent, incisive, severe, caustic, sarcastic, trenchant",
+302,conjecture,추측하다|추측,surmise; suspect; infer; deduce; make a shot at; guess; guesswork; supposition; speculation,Experts conjecture that the ceramic vase was made five hundred years ago.
+303,dismal,"(기분이) 우울한|(광경이) 쓸쓸한|형편없는, 참담한",causing sadness or depression; miserable; gloomy; poor,
+304,delinquent,"비행을 저지른, 비행자의|직무 태만의|(세금 등이) 체납된, 연체된|(직무) 태만자|범법자, 비행소년",law-breaking; remiss; neglectful; negligent; derelict; overdue; unpaid; in arrears; neglecter; defaulter; offender; wrongdoer; lawbreaker; culprit; criminal,
+305,frivolous,"경박한, 경솔한|까부는|사소한, 하찮은",careless; flippant; imprudent; frisky; trivial; trifling; paltry; petty; piddling; negligible; futile,
+306,copious,"(공급량, 사용량 등이) 풍부한, 막대한",abundant; plentiful; ample; voluminous; sufficient; opulent; exuberant; profuse; numerous,
+307,encroach,"(남의 나라, 땅 등을 조금씩) 침입하다|(남의 권리 등을) 침해하다",trespass upon; break in; intrude; invade; burgle; enter into forcibly; infringe upon; violate,This treaty encroaches upon the rights of the Korean people.
+308,implicate,"(범죄에) 관련시키다, 연루시키다|(나쁜 것을) 원인임을 시사하다","incriminate, inculpate, be involved in, be entangled in;connotation, involvement",
+309,tenacious,"(의견 등을) 고집하는, 고집이 센|집요한|기억력이 좋은",stubborn; persistent; determined; obstinate; pertinacious; obdurate; unyielding; rigid; bigoted; pigheaded; restive; retentive,The bulldog was remarkably tenacious. He wouldn't let go of the robber's leg even when the man rained blows down on his head.
+310,vigilant,"경계하고 있는, 방심하지 않는",watchful; alert; wary; cautious; guarded; watchfulness; precaution; surveillance,
+311,misdemeanor,경범죄|비행|악행,wrongdoing; misconduct; misdeed; petty offense,Spitting on the street is a misdemeanor.
+312,impending,"(불길한 일이) 절박한, 박두한",imminent; forthcoming,
+313,acquire,"획득하다, 습득하다|배우다, 몸에 익히다",obtain; come by; procure; take on; learn; master,"Once one has acquired the habit, smoking is very difficult to give up."
+314,amenable,"순종하는, 잘 받아들이는|복종할 의무가 있는","agreeable, receptive, responsive;accountable, answerable, liable",
+315,confine,한정하다|제한하다|가두다|경계|국경-범위-영역,box up; restrict; incarcerate; define; limit,He asked that I confine myself to the subject.
+316,posthumous,사후의|사후에 생긴|유복자의,after-death; postmortem; after one’s death,The critics acclaimed him after the posthumous publication of his novel.
+317,irksome,"짜증나는, 귀찮은, 지루한","tedious, tiresome, annoying, irritating",
+318,prescient,"미리 아는, 선견지명이 있는",prophetic; foresight,
+319,lenient,"(처벌 등이) 너그러운, 관대한|(약·위로 등 고통·긴장 등을) 완화시키는",merciful; generous; mild; tolerant; liberal; magnanimous; charitable; broad-minded; benevolent; gracious; genial; warmhearted; mollifying; sedative; palliative; mitigative; emollient; soothing,Everybody told him that his grandfather used to be a lenient man.
+320,concede,"(마지못해) 인정하다, 시인하다, 승인하다|(권리, 특권 등을) 마지못해 양보하다",admit as true; grant; acknowledge; confirm; affirm; ratify; sanction; approve; yield; relinquish; compromise,
+321,augment,"증가시키다, 가중시키다|증가하다",increase; enlarge; expand; magnify; aggrandize; swell; multiply; rise; grow,
+322,fend,"(타격·질문 등을) 받아넘기다, 피하다|꾸려가다; 부양하다|저항하다, 방어하다","ward off, keep away from; care for; take care of oneself",
+323,manifest,분명히 나타내다|표명하다|명백한|분명한,show; display; demonstrate; express; appear; evident; obvious,The king manifested his pleasure with a hearty laugh.
+324,aftermath,"전쟁, 재해 등의 여파, 결과","resulting situation, fallout, consequence, outcome, result, aftereffect",
+325,distinguish,"구별하다, 식별하다|돋보이게 하다|(~와 차이를) 구별하다",discriminate; differentiate; perceive; discern; mark; singularize; eminent; evident; obvious; singular,The microscope enables scientists to distinguish an incredible number and variety of bacteria.
+326,adverse,"(조건, 영향, 날씨 등이) 부정적인, 불리한|거스르는, 역방향의, 반대하는",unfavorable; disadvantageous; unlucky; unfortunate; opposite; contrary; counter; diametric; enemy; opponent,
+327,eradicate,"뿌리째 뽑다, 박멸하다, 근절하다",get rid of; remove; destroy; exterminate; eliminate; uproot; wipe out; root out; extirpate; extinguish,"Once a species begins to run amok, it is extremely difficult to eradicate."
+328,entice,"꾀어서 ~시키다|유혹하다, 유인하다",allure; seduce; tempt; lure; attract,
+329,adroit,"교묘한, 손재주가 있는|기민한",skillful; seasoned; dexterous; adept; facile; skilled; be good at; be at home in; dexterity; dexterously,
+330,imperceptible,"지각, 감지할 수 없는|알 수 없는|미세한, 경미한",indiscernible; unnoticeable; inappreciable; incognizable; unrecognizable; invisible,
+331,laudatory,칭찬[찬미]의,"complimentary, praising, commendatory, panegyrical, acclamatory, eulogistic",
+332,predicament,"곤경, 궁지|(논리적, 철학적 단정의) 종류, 범주",plight; dilemma; hardship; quandary; clog; scrape; jam; difficulty; be in a plight; category; class,
+333,abridge,"(책 등을) 축약하다|단축하다, 삭감하다","shorten, abbreviate, condense, summarize, curtail, reduce, lessen, diminish, retrench, cut down",
+334,benediction,축복|(식전·식후의) 감사기도,"blessing, saying grace, mercy",
+335,commitment,"위임, 떠맡은 일, 임무|약속, 공약, 언질, 언명|헌신, 전념",undertaking; commission; duty; pledge; promise; vow; covenant; devotion; dedication,I can't do this job right now because of other commitments.
+336,supplant,"(물건을) 대체하다|(사물에) 대신하다|(남의) 자리에 들어앉다, 찬탈하다",replace; substitute; supersede; usurp; seize,
+337,extraneous,"비본질적인|(주제와) 직접적인 관계가 없는|외래의, 외부에서 오는, 외래종의",irrelevant; extrinsic; accidental; impertinent; unessential; nonessential; foreign; adventive; outward; external,
+338,abolish,"(법률, 제도, 관습 등을) 폐지하다",do away with; abrogate; eliminate; destroy; nullify; annul; rescind; revoke; repeal,
+339,subsidiary,자회사|보조금|보조의|종속적인,branch; appurtenant; accessory; secondary; subordinate; adjunct; auxiliary; ancillary,"In an effort to diversify its operations, the corporation announced it was acquiring a subsidiary company."
+340,discretion,"분별력, 판단력, 신중함, 사려|(자유) 재량(권)",judgment; discernment; discrimination; prudence; circumspection; determination; prudent; cautious; circumspect; scrupulous; thoughtful; keen; considerate; attentive; canny; polite; courteous; well-mannered; civil; cautiously,This TV program contains adult materials and viewers’ discretion is advised.
+341,perspicuous,"(언어·문체 등이) 명쾌한, 명료한","clear, lucid, pellucid, distinct, limpid, luculent, luminous, transpicuous",
+342,immaculate,티 없는|순결한|오점이 없는|결점 없는,spotless; stainless; impeccable; flawless; unsullied,Presidential candidates must have an immaculate past record.
+343,allude,"암시하다,(암시적으로) 언급하다","insinuate, imply, hint, intimate, suggest, speak indirectly about",
+344,congruous,"일치하는, 조화하는|적절한, 적당한",harmonious; compatible; consistent; correspondent; apposite; appropriate; suitable; proper; apt; fit; befitting; adequate,
+345,aloof,"무관심한, 냉담한, (태도가) 쌀쌀맞은|~와 거리를 두는","detached, distant, indifferent, cold, stand off",
+346,intrigue,"당황하게 하다, 어찌할 바를 모르게 하다|호기심을 자극하다, 흥미를 돋우다|음모를 꾸미다, 술책을 부리다|음모, 계략, 밀통, 갈등|(소설의) 줄거리",perplex; bewilder; ruffle; overwhelm; puzzle; excite; arouse; conspire; concoct; cabal; plot; scheme; stratagem; tactics; fascinating,
+347,remuneration,"보수,보상,급여","pay, reward, requital, recompense, compensation, fee, salary, wage",
+348,lethargic,"무기력한, 활발하지 못한|혼수상태의",apathetic; sluggish; torpid; inert; stuporous; soporose; comatose; coma; trance; stupor; sopor; lassitude; drowsily,
+349,flippant,"경박한, 경솔한|(태도 등이) 무례한","frivolous, careless, light, flirtatious, frisky;impertinent",
+350,fervent,"열렬한, 강렬한, (감정 따위가) 격한|뜨거운, 타는 듯한, 백열의","ardent, passionate, enthusiastic;blazing, flaming, glowing, incandescent",
+351,concurrent,"동시에 일어나는, 수반하는|일치하는",simultaneous; coincident; coincidental; accompanying; concomitant; agree with; see eye to eye on,
+352,pensive,(특히 슬픈 걱정 때문에) 깊은 생각[수심]에 잠긴,"thoughtful, musing, meditative, reflective, contemplative, deliberative, ruminative, sorrowful, mournful, doleful, rueful",
+353,ponder,"숙고하다, 곰곰이[깊이] 생각하다","think about, consider, muse about, mull over, deliberate, contemplate, meditate, ruminate, cogitate",
+354,adept,"숙련된, 숙달된, 노련한|숙련자, 노련가",skilled; skillful; expert; conversant; seasoned; proficient; experienced; good at; expert; craftsman; skilled worker,
+355,digressive,"주제를 벗어나기 쉬운, 지엽적인","deflectable, rambling, tangential, excursive",
+356,facilitate,"(일을) 용이하게 하다|촉진, 조장하다",expedite; promote; accelerate; hasten; speed,
+357,preposterous,"앞뒤가 뒤바뀐, 비상식적인, 터무니없는","absurd, senseless, exorbitant, nonsensical, irrational, unreasonable, illogical",
+358,supersede,낡은 것을 새로운 것이 대체하다,"replace, supplant, take the place of",
+359,detest,"혐오하다, 몹시 싫어하다","abhor, loathe, abominate, hate, dislike, execrate, disrelish, nauseate",
+360,abate,(비바람이) 잦아들다|(열이) 내리다|줄다|누그러뜨리다,die down; let up; peter out; lessen; decline; decrease; diminish; wane; reduce,The storm has abated.
+361,abstruse,"난해한, 심오한",hard to understand; difficult; abstruse; deep; secret; profound; recondite; obscure; complicated; esoteric,
+362,slander,"비방, 욕설, (법) 구두 명예 훼손|비방하다, 명예를 훼손하다","libel, aspersion, abuse, blasphemy, obloquy, revilement, calumny, defamation, vilification, slur, traducement, denigration, smear;malign, revile, libel, asperse, blaspheme, slur, defame, traduce, denigrate, calumniate, vilify, blacken, bespatter",
+363,progeny,"(동물의) 자손, 자식, 후계자|결과","offspring, posterity, successor, descendant;outcome, result",
+364,affliction,"고통, 고통의 원인, 질병","misery, anguish, distress, torment",
+365,compelling,"흥미진진한|(이론이) 설득력 있는|어쩔 수 없는, 강제적인|침해, 주목하지 않을 수 없는",interesting; exciting; intriguing; forceful; unavoidable; noteworthy; force; coerceness; impel; oblige,
+366,penitent,"회개하는, 뉘우치는|회개자, 참회자","repentant, apologetic, remorseful, contrite, regretful, compunctious, rueful",
+367,procrastinate,"늑장부리다, 꾸물거리다|미루다, 연기하다","dawdle, delay, tarry, linger, lag, dally;put off, postpone, defer, adjourn, suspend, hold off",
+368,perfidy,"배반, 배신행위","treachery, disloyalty, betrayal, unfaithfulness, infidelity, renegade, apostasy, false-heartedness",
+369,blunt,"(칼 등이) 무딘, 뭉툭한, (사람이) 둔한|(사람이나 말이) 직설적인, 무뚝뚝한|무디게 하다, 무뎌지다","dull, unsharpened, unpointed, pointless, outspoken, forthright, brusque, curt",
+370,parsimony,지나친 절약|인색,stinginess; niggardliness; stingy; frugal; miserly,
+371,erudite,"학식 있는, 박식한, 현학적인|박식한 사람",scholarly; specialized; learned; scholastic; academic; well-informed; savant; a walking dictionary,
+372,defect,"결점, 결함, 약점|결손, 부족액|탈퇴하다, 변절하다, 도망가다","flaw, foible, imperfection, fault, shortcoming, drawback, demerit, blemish, weakness;deficit;secede",
+373,consume,"소비하다, 다 써버리다, 소모하다|먹다, 마시다|소비되다|소멸하다|야위다",use up; waste; swallow up; deplete; eat; drink,
+374,mortify,"굴욕감을 주다, 창피를 주다",humiliate; disgrace; shame; humiliating,
+375,obliterate,"(흔적·기억을) 없애다, 지우다","efface, eradicate, erase, delete, wipe out, expunge, blot out, rub out",
+376,prerequisite,"미리 필요한,전제가 되는,불가결한|필요조건,필수조건","required, requisite, necessary, essential, mandatory, imperative, indispensable, requirement, precondition",
+377,prevail,"유행하다, 보급되다, 널리 퍼지다|우세하다, 압도하다, 이기다|설득하여 ~시키다",be widespread; permeate; pervade; diffuse; propagate; dominate; predominate; triumph; beat; persuade,
+378,tedious,"너무 길어서 지루한, 지겨운, 따분한",boring; dull; irksome; tiresome; prosaic; monotonous; dreary; wearisome,
+379,delegate,"권한 등을 위임하다, 맡기다|대표나 대리인으로 파견하다|대표, 사절, 대리인","assign, depute, deputize",
+380,exalt,"칭찬하다, 찬양하다|(신분, 지위 등을) 높이다, 승진시키다","extol, glorify, laud, applaud, praise, acclaim, eulogize;promote, elevate, advance",
+381,arduous,"(일이) 힘이 많이 드는, 고된",difficult; laborious; strenuous; backbreaking; operose; toilsome,
+382,delve,(서적·기록 등을) 탐구하다|(가방이나 호주머니 등을) 샅샅이 뒤지다|(구멍 등을) 파다|동굴|움푹 팬 곳,explore; examine; investigate; probe; scrutinize; search for; inquire into; seek anxiously; cavern; tunnel; grotto; cave,We must delve more deeply to find the reason for the frequent earthquakes in the area.
+383,prominent,튀어나온|저명한|탁월한,protruding; projecting; eminent; notable; important,The sawfish is easily recognized by its prominent sawlike head.
+384,prowess,"훌륭한 솜씨|용감, 용맹|용감한 행위",unusual ability or skill; superior ability; exceptional valor; intrepidity; gallantry; heroism; bravery; dauntlessness; daring; lionheartedness,
+385,furtive,"남몰래 하는, 남의 눈을 속이는, 은밀한",stealthy; sly; clandestine; covert; insidious; surreptitious; secret; underhand; creeping; under-the-table; hush-hush; secretly; in private; in privy; off the record,
+386,indignation,"(악·부정 따위에 대한) 분개, 분노","resentment, anger, outrage, rage, exacerbation, fury, wrath",
+387,profuse,"(땀,출혈,눈물 등이) 많은|(칭찬,사과,씀씀이가) 아낌없는","abundant, plentiful, copious, exuberant, lavish, prodigal, generous, liberal",
+388,infringe,법 등을 위반하다|권리를 침해하다,"trespass on, encroach upon, violate",
+389,shrewd,"영리한, 날카로운|빈틈없는, 재빠른",sharp; clever; astute; canny; smart; nimble; agile; prompt; astutely,
+390,swindle,"사취하다, 남을 속이다|사기, 속임수","hoax, defraud, deceive, hype, gyp, scam;deceit, trickery, wile, gimmick, chicanery",
+391,discrepancy,"(같아야 할 것들 사이의) 차이,불일치,괴리","difference, disparity, gap, discord, dissimilarity",
+392,impoverished,"가난해진,가난한|(토지 따위가) 메마른,허약해진","destitute, poor, indigent, impecunious, penniless, penurious, poverty-stricken, barren, unfertile, unproductive, sterile",
+393,heinous,"악랄한, 흉악한, 가증스러운","hideous, very wicked, reprehensible, shocking and immoral, atrocious, abominable, odious, hateful, villainous, diabolic",
+394,evince,"(감정을) 분명히 밝히다, (능력을) 발휘하다","show clearly, clarify, demonstrate, express, manifest, display, elucidate, explicate",
+395,holistic,"전체론의, 전체적인|전신용의","whole, universe, catholic, general",
+396,sagacious,"현명한, 영리한, 슬기로운","wise, discerning, sage, shrewd, clever, intelligent",
+397,amorphous,확실한 형태가 없는|무정형의,lacking in organization and form; indeterminate; formless,The sculptor will convert this amorphous piece of clay into a beautiful bust.
+398,intimidate,협박하다|위협하여 ~하게 하다,threaten; frighten; terrify; browbeat; menace; coerce; pressurize; bully; scare; blackmail,Attempts to intimidate people into voting for the governing party did not work.
+399,compound,"(명사 앞에서) 복합의, 합성의|혼합물, 화합물, 복합어|(큰 건물이나 시설 따위의) 구내, 영내|혼합하다, (약을) 조제하다|(문제를) 더 심각하게 만들다, 악화시키다|타협하다",synthetic; composite; mixed; combined; composition; a synthetic product; complex; precincts; premises; mingle; intermingle; concoct; mix; blend; aggravate; deteriorate,
+400,inculcate,"(사상·감정 등을) 주입하다, 되풀이하여 가르치다","infuse, indoctrinate, impart, instill, implant, drill, infiltrate, inoculate, inseminate, insinuate",
+401,pervasive,"널리 퍼진, 만연한|(구석구석) 스며드는",widespread; common; prevalent; rampant; extensive; universal; ubiquitous; permeative; imbue,
+402,pertinent,"적절한, 관련된|~에 속하는",relevant; suitable; felicitous; fitting; adequate; proper; becoming; appropriate; opportune,Please keep your comments pertinent to the topic under discussion.
+403,expediency,"(도덕적이기 보다는) 편리한 방편, 편의주의",shortcut; handy method,
+404,verdict,"배심원단의 평결|구어 판정, 판단","judgment, decision",
+405,eclectic,"절충적인, 취사선택하는|(취미 등이) 폭넓은","selective, diverse, broad, varied, comprehensive, extensive",
+406,coerce,"강제하다, 위협하다, 강요하다|억압하다, 구속하다, 지배하다",compel; impel; force; enforce; urge; press; constrain; intrude; obtrude; impose; besiege; squeeze; extort; exact; oblige,
+407,congenial,"(건강 등에) 알맞은, 쾌적한, 기분 좋은|(성질, 취미 등이) 같은, 마음이 맞는",pleasant; favorable; friendly; agreeable; cognate; kindred,
+408,defer,"연기하다, 미루다|(징병을) 유예하다|(남의 의견에) 따르다|경의를 표하다",postpone; delay; put off; adjourn; pay homage to; show one's respect to,The railway workers union deferred an all-out strike plan it had prepared for Thursday.
+409,prejudice,"(성별이나 인종에 대한) 편견|(차별대우로 입은) 손해, 불이익|(수동) 편견을 갖게 하다|해를 끼치다","bias, jaundice, prejudgment, preconception, preoccupation, prepossession, partiality, favoritism, predilection, preference, disadvantage",
+410,squalid,지저분한|불결한|비열한|치사스러운,dirty; sordid; filthy; dingy; nasty; mean,She was living in very squalid conditions.
+411,feasible,"실행할 수 있는, 가능한|그럴싸한, 있음직한",practicable; possible; viable; executable; attainable; workable; probable; plausible; likely,The first thing we have to do is review whether the project is feasible or not.
+412,compensate,"보상하다, 배상하다|(결점 등을) 보완하다, 상쇄하다",make up for; indemnify; remunerate; recompense; reimburse; complement; supplement,The bank acknowledged its error but refused to compensate the customer for his loss.
+413,prevalent,"일반적으로 행하여지는, 유행하는|우세한, 우월한",popular; widespread; prevailing; current; in vogue; in fashion; rampant; epidemic; superior; ascendant; ruling; regnant; dominant; predominant; preponderant,"The new flu virus, H1N1, was prevalent all over the country last year."
+414,beguile,"매혹하다, 매료시키다|구슬리다, 속여서 ~하게 하다|(어린이들을) 기쁘게 하다","captivate, entice, allure, charm, enchant, fascinate;delude, juggle, take in, cheat, bamboozle, hoodwink;entertain, amuse",
+415,tout,(제품·서비스를) 광고[홍보]하다|(사람들을 설득하기 위해) 장점을 내세우다,"brag publicly about, loudly trumpet;praise",
+416,deprecate,강력히 반대하다|비하하다,"to express disapproval of, discountenance;criticize, belittle, disparage, derogate, vilipend, vilify, run down",
+417,redundant,여분의|과다한|남아도는|불필요한|말이 많은|장황한,superfluous; surplus; inessential; repetitious; verbose; tedious; wordy; prolix,Shawn's article was redundant; he kept saying the same thing over and over again.
+418,galvanize,(충격요법을 써서) ~하게 하다|~에 아연 도금을 하다,stir; spur; invigorate,Ideas alone were not enough to galvanize the public into action.
+419,caliber,재능|도량|품질|직경|구경,quality; competence; capacity; character; personality; diameter,"A system of education should be judged by the caliber of the students it turns out, for quality is preferred to quantity."
+420,equivocal,"두 가지 뜻으로 해석되는|뜻이 뚜렷하지 않은|(말 등이) 모호한, 분명치 않은",ambiguous; ambivalent; dubious; vague; obscure; unclear; indefinite; imprecise,He always equivocates when he does not want to commit himself to giving an exact answer.
+421,stagnant,"(물이) 흐르지 않는,고여 있는|침체된,불경기의","still, stationary, inactive, sluggish, flat, slack",
+422,disclaimer,"(방송 등에서) 면책을 표시하는 경고 문구|부인, 거부, 포기, 권리포기각서, 포기자","escape clause, exemption clause;denial, negation, refusal, disavowal, repudiation, renunciation",
+423,discernible,"인식, 식별할 수 있는",obvious; recognizable; cognizable; perceptible; perceivable; observable; appreciable; descried; recognize; appreciate,
