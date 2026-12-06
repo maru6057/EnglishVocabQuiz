@@ -47,7 +47,12 @@ const availableDays = [
     "day38",
     "day39",
     "day40",
-    "day41"
+    "day41",
+    "day42",
+    "day43",
+    "day44",
+    "day45",
+    "day46"
 ];
 
 
